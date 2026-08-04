@@ -10,7 +10,7 @@ bandit==1.7.5
 safety==2.3.4
 
 # Testing
-pytest==7.4.3
+pytest==9.0.3
 pytest-cov==4.1.0
 pytest-mock==3.12.0
 
@@ -29,7 +29,7 @@ sarif-om==1.0.4
 pyyaml==6.0.1
 
 # HTTP requests for testing GitHub API integration
-requests==2.32.4
+requests==2.33.0
 
 # Template rendering for advanced PR comments
 jinja2==3.1.6
